@@ -4,7 +4,7 @@ Spec-grade recipes for tools your coding agent should build natively in your own
 
 ## Why Recipes Instead of Repos?
 
-1. **Zero supply-chain trust tax:** Developer workflow tools sit next to production shells, SSH keys, and `127.0.0.1` ports. Generating ~3 zero-dependency stdlib files inside your own workspace means there's no third-party code to trust, only a short prompt and the code your agent writes, both of which you can read (see [Read Before You Run](#read-before-you-run)).
+1. **Minimal supply-chain trust:** Developer workflow tools sit next to production shells, SSH keys, and `127.0.0.1` ports. Generating ~3 zero-dependency stdlib files inside your own workspace means there's no third-party code to trust, only a short prompt and the code your agent writes, both of which you can read (see [Read Before You Run](#read-before-you-run)).
 2. **Harness-native fit:** Every developer's agent setup differs (`agy`, Claude Code, Gemini CLI, `tmux`, `rex`, Fish, Zsh, sandbox policies). A static package either bloats with brittle adapters or breaks outside the author's setup; a recipe lets your agent inspect your environment and wire the seam natively.
 3. **Hard-won invariants included:** Naive one-line prompts walk into predictable UX and security traps. Each recipe encodes the exact state-machine, IPC, and security boundaries discovered through real dogfooding and adversarial review.
 
