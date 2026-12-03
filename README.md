@@ -22,3 +22,4 @@ A recipe prompt is instructions for an agent that has shell access to your machi
 | Recipe | Problem Solved | Footprint | Cold Replay Estimate |
 |---|---|---|---|
 | [`playbook`](./recipes/playbook.md) | Keep spatial operational/hardware/launch checklists out of terminal scrollback via a live `127.0.0.1` UI tethered to your active agent session | Python 3 stdlib + 1 offline HTML file (`0` deps) | ~10 min |
+| [`spine`](./recipes/spine.md) | Write a spec by ruling on one adversarial scenario at a time, with the draft, current scenario, and full ledger in a live `127.0.0.1` UI and rules enforced by an append-only log | Python 3 stdlib + 1 offline HTML file (`0` deps; Quint optional) | Not yet measured |
